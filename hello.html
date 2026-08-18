@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevApp - Minimal Task Management</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            /* Nice minimal gradient */
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+            color: #2d3748;
+            padding: 20px;
+        }
+
+        /* Container Card */
+        .card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            max-width: 420px;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Typography */
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #4f46e5, #06b6d4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #1a202c;
+            margin-bottom: 12px;
+        }
+
+        p {
+            font-size: 15px;
+            color: #718096;
+            line-height: 1.5;
+            margin-bottom: 32px;
+        }
+
+        /* Feature List */
+        .features {
+            text-align: left;
+            margin-bottom: 32px;
+            list-style: none;
+        }
+
+        .features li {
+            font-size: 14px;
+            color: #4a5568;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .features li::before {
+            content: "✓";
+            color: #4f46e5;
+            font-weight: bold;
+        }
+
+        /* CTA Button */
+        .btn {
+            display: inline-block;
+            width: 100%;
+            padding: 14px;
+            background: #1a202c;
+            color: #ffffff;
+            border: none;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(26, 32, 44, 0.1);
+        }
+
+        .btn:hover {
+            background: #2d3748;
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="logo">DevApp</div>
+        <h1>Task management, simplified.</h1>
+        <p>A friction-free workspace built for developers to track code, bugs, and sprints without the clutter.</p>
+        
+        <ul class="features">
+            <li>Markdown-ready task descriptions</li>
+            <li>Keyboard-first command menu</li>
+            <li>Git repository integrations</li>
+        </ul>
+
+        <a href="#" class="btn">Get Started Free</a>
+    </div>
+
+</body>
+</html>
+
